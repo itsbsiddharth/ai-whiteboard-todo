@@ -1,4 +1,4 @@
-# 📋 AI Whiteboard TO Screen app
+# 📋 AI Whiteboard TO Mobile lock Screen 
 
 A completely serverless, single-file web app that uses AI to read handwritten whiteboard to-do lists and turn them into an interactive digital dashboard. 
 
@@ -22,3 +22,5 @@ Because this app has no backend, you just need to add your own free Gemini API k
 4. Scroll down to line **203** and find this variable:
    ```javascript
    const apiKey = 'YOUR_GEMINI_API_KEY_HERE';
+5. Replace YOUR_GEMINI_API_KEY_HERE with your actual API key.
+6. Save the file and open index.html in any web browser!
