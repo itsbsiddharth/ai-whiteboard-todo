@@ -1,4 +1,4 @@
-# 📋 AI Whiteboard Todo App
+# 📋 AI Whiteboard TO Screen app
 
 A completely serverless, single-file web app that uses AI to read handwritten whiteboard to-do lists and turn them into an interactive digital dashboard. 
 
