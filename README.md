@@ -1,13 +1,15 @@
-# Whiteboard Todo
+# Boardlight
 
-I used to take a photo of my hostel whiteboard and set it as my lock screen. Every time I crossed something off, I had to take another photo. Now I prop my phone up on the desk and tick things off there.
+I used to set a photo of my hostel whiteboard as my lock screen. Every time I finished something, I had to take another photo. Boardlight lets me prop my phone on my desk and tick things off next to a clock.
 
-The whole app lives in [index.html](index.html). It sends a photo to Gemini, turns the handwriting into a checklist and saves the list in the browser. It also shows a clock and asks the browser to keep the screen awake.
+[Try the sample list](https://itsbsiddharth.github.io/ai-whiteboard-todo/) without a key or a photo. Add a task, check it off and watch the progress bar. Changes are saved in this browser.
 
-## Try it locally
+## Run it locally
 
-1. In a local copy of `index.html`, set `apiKey` to your own Gemini API key. Keep that copy private because the key is visible in the page source.
-2. Run `python -m http.server 8000 --bind 127.0.0.1` and open <http://localhost:8000>.
-3. Choose a photo, check the transcription and add or remove tasks as needed.
+The whole app is in [index.html](index.html). Run `python -m http.server 8000 --bind 127.0.0.1` here and open <http://localhost:8000>.
 
-Only use photos you're comfortable sending to Gemini. Clearing site data removes the saved checklist.
+## Photo scanning
+
+The hosted demo has no API key. The experimental scanner uses Gemini 1.5 Flash and depends on that model being available. It sends the photo to Google. Check the transcription before relying on it.
+
+Only configure `apiKey` in a private local copy. Anyone with access to the page source can read it. Never publish that copy.
